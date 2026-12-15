@@ -1,0 +1,4 @@
+# Runtime dependencies for BotDeck (Python 3.11+)
+PySide6>=6.5,<7
+discord.py>=2.3,<3
+aiogram>=3.4,<4

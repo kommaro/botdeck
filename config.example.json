@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "app": {
+    "language": "ru",
+    "theme": "system",
+    "close_to_tray": true,
+    "autostart_gui": false,
+    "autostart_bots": true,
+    "log_level": "INFO",
+    "logs_dir": "logs",
+    "health_check_interval": 2,
+    "stop_timeout": 5,
+    "max_restart_attempts": 3,
+    "restart_base_delay": 5
+  },
+  "bots": [
+    {
+      "id": "demo-discord",
+      "name": "Demo Discord",
+      "platform": "discord",
+      "file": "bots/dummy_discord.py",
+      "token": "",
+      "token_env": "DISCORD_BOT_TOKEN",
+      "token_source": "settings",
+      "pinned": true,
+      "autostart": false,
+      "auto_restart": true,
+      "history_limit": 500
+    },
+    {
+      "id": "demo-telegram",
+      "name": "Demo Telegram",
+      "platform": "telegram",
+      "file": "bots/dummy_telegram.py",
+      "token": "",
+      "token_env": "TELEGRAM_BOT_TOKEN",
+      "token_source": "settings",
+      "pinned": false,
+      "autostart": false,
+      "auto_restart": true,
+      "history_limit": 500
+    }
+  ]
+}
